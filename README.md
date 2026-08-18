@@ -19,7 +19,7 @@ S možnosťou čítať článok bez okolitého balastu.
 
 ### CoreWeb 1.0
 
-**[STIAHNUŤ COREWEB 1.0 — APK](release/CoreWeb-1.0.apk)**
+**[STIAHNUŤ COREWEB 1.0 — APK](https://github.com/stanochillart/CoreWeb-Releases/raw/refs/heads/main/Releases/CoreWeb-1.0.0-release-signed.apk)**
 
 **Android 9+ · bez účtu · bez analytiky**
 
@@ -55,13 +55,13 @@ Po načítaní sa CoreWeb pokúsi odstrániť prvky, ktoré zbytočne prekrývaj
 
 Jedna z hlavných myšlienok CoreWebu:
 
-**nemusíš neustále klikať na „Súhlasím“.**
+**nemusíš neustále klikať na „Súhlasím".**
 
 Cookies sú predvolene vypnuté.
 
 CoreWeb:
 
-* automaticky nestláča tlačidlo „Accept“,
+* automaticky nestláča tlačidlo „Accept",
 * nesnaží sa za teba odsúhlasiť cookies,
 * blokuje cookies tretích strán,
 * odstraňuje známe cookie a GDPR bannery,
