@@ -1,4 +1,4 @@
-**English** · [Slovenčina](README.sk.md)
+**English** · [Slovenčina](https://stanochillart.github.io/CoreWeb/sk/) · [Čeština](https://stanochillart.github.io/CoreWeb/cs/) · [Polski](https://stanochillart.github.io/CoreWeb/pl/) · [Deutsch](https://stanochillart.github.io/CoreWeb/de/) · [Italiano](https://stanochillart.github.io/CoreWeb/it/) · [Español](https://stanochillart.github.io/CoreWeb/es/)
 
 # CoreWeb
 
