@@ -34,4 +34,6 @@ Nie je to Chrome. Nemá karty ako počítač. Neotvorí článok, ktorý ti serv
 
 **[Stiahnuť CoreWeb](https://github.com/stanochillart/CoreWeb/releases/download/v1.1/CoreWeb-1.1.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

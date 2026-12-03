@@ -34,4 +34,6 @@ This is not Chrome. It has no desktop tabs. It will not open an article the serv
 
 **[Download CoreWeb](https://github.com/stanochillart/CoreWeb/releases/download/v1.1/CoreWeb-1.1.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
